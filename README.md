@@ -33,7 +33,9 @@
 
 ##### My Github Stats
 
-![Gadiza Fauzi GitHub stats](https://github-readme-stats.vercel.app/api?username=gadizafauzi&show_icons=true&theme=radical)
+
+
+![Gadiza's GitHub stats](https://github-readme-stats.vercel.app/api?username=gadizafauzi&show_icons=true&theme=radical)
 <!--
 **gadizafauzi/gadizafauzi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
