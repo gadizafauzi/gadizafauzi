@@ -1,50 +1,136 @@
-## Hello World! I'm Gadiza Fauzi 👋
+<p align="center">
+  <img src="img/github-header-banner.png" alt="Gadiza Fauzi Banner" width="100%">
+</p>
 
-![Gadiza Fauzi](img/github-header-banner.png)
+---
 
-🌱 I’m currently learning [**Laravel**](https://laravel.com) Framework
+## 🚀 About Me
 
-##### Skills
+- Software Engineering Student
+- Passionate about Software Development, Web Development, and Artificial Intelligence
+- Currently learning Laravel Framework and modern software engineering practices
+- Interested in solving real-world problems through technology
+- Enjoy turning ideas into practical applications
+- Continuously learning through projects and hands-on experience
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,javascript,php,nodejs&theme=light)](https://skillicons.dev)
+---
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+## 🛠️ Tech Stack
 
+<div align="center">
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+| Java | Python | JavaScript | PHP |
+|:----:|:------:|:----------:|:---:|
+| <img src="https://skillicons.dev/icons?i=java" width="50" /> | <img src="https://skillicons.dev/icons?i=python" width="50" /> | <img src="https://skillicons.dev/icons?i=js" width="50" /> | <img src="https://skillicons.dev/icons?i=php" width="50" /> |
 
+| HTML | CSS | Tailwind CSS | Laravel |
+|:----:|:---:|:-----------:|:-------:|
+| <img src="https://skillicons.dev/icons?i=html" width="50" /> | <img src="https://skillicons.dev/icons?i=css" width="50" /> | <img src="https://skillicons.dev/icons?i=tailwind" width="50" /> | <img src="https://skillicons.dev/icons?i=laravel" width="50" /> |
 
+| MySQL | Git | GitHub |
+|:-----:|:---:|:------:|
+| <img src="https://skillicons.dev/icons?i=mysql" width="50" /> | <img src="https://skillicons.dev/icons?i=git" width="50" /> | <img src="https://skillicons.dev/icons?i=github" width="50" /> |
 
-<img src="https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+</div>
 
-<img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
+---
 
-##### Connect with me
+## 📊 GitHub Statistics
 
-![https://www.instagram.com/gadizafauzii](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
-![https://www.linkedin.com/in/gadiza-fauzi](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
+<div align="center">
+  <table>
+    <tr>
+      <td>
+        <img src="https://github-readme-stats.vercel.app/api?username=gadizafauzi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" width="400" />
+      </td>
+      <td>
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gadizafauzi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" width="360" />
+      </td>
+    </tr>
+  </table>
+</div>
 
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gadizafauzi&theme=tokyonight&hide_border=true&background=0d1117" width="700" />
+</div>
 
-##### My Github Stats
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gadizafauzi&theme=tokyonight" width="800" />
+</div>
 
-![Gadiza's GitHub stats](https://github-readme-stats.vercel.app/api?username=gadizafauzi&show_icons=true&theme=radical)
-<!--
-**gadizafauzi/gadizafauzi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🤝 Connect With Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <a href="https://www.linkedin.com/in/gadiza-fauzi">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/gadizafauzii">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:gadizafauzi@example.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/gadizafauzi">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=gadizafauzi&theme=tokyonight&no-frame=true&row=2&column=4&margin-w=15&margin-h=15" />
+</div>
+
+---
+
+## 📈 Activity Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gadizafauzi&theme=tokyo-night&bg_color=0d1117&hide_border=true" width="800" />
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Favorite Quote
+
+> *"The best way to learn is by building."*
+
+</div>
+
+---
+
+<div align="center">
+
+### 🐍 Snake Eating My Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gadizafauzi/gadizafauzi/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gadizafauzi/gadizafauzi/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/gadizafauzi/gadizafauzi/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+### 👀 Visitor Counter
+
+<img src="https://komarev.com/ghpvc/?username=gadizafauzi&color=6C63FF&style=for-the-badge" />
+
+</div>
+
+---
+
+<div align="center">
+
+⭐ **Thanks for visiting my profile!** ⭐
+
+</div>
